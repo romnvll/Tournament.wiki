@@ -3,15 +3,22 @@ Il s'agit d'un logiciel de gestion de tournoi de handball avec la methode du rou
 
 le logiciel est capable de :
 * Gestion de plusieurs tournois
+![image](https://github.com/romnvll/Tournament/assets/1440006/3f7db5f3-f31b-4b37-a9d1-9e95c57ad05e)
 * Gestion des équipes
 * Gestion des categories (Minihand,U11, U13 ... loisir )
 * Gestion automatiques des poules
+![image](https://github.com/romnvll/Tournament/assets/1440006/418888f2-845b-43d0-91f8-3f0b2befa584)
+
 * Création automatique des rencontres
 * Aide au placement des rencontres avec gestion de multiple terrain
 * Calcul automatique des points en fonction des scores
 * Generation de QR code pour les evenements
 
+
 C'est aussi
 * Une vue organisateur
-* Une vue coach
-* Une vue pour la ou les tables
+* Une vue coach et le publique ( idéal pour savoir quand et ou jouer ! )
+![image](https://github.com/romnvll/Tournament/assets/1440006/cf65f653-c29c-41f6-a80b-b88bd5b15cd8)
+
+* Une vue pour la ou les tables. La table peut connaitre toutes les rencontres d'un terrain
+![image](https://github.com/romnvll/Tournament/assets/1440006/bc87b254-422a-432f-af17-2933ad6cfccf)
