@@ -11,6 +11,8 @@ le logiciel est capable de :
 
 * Création automatique des rencontres
 * Aide au placement des rencontres avec gestion de multiple terrain
+![image](https://github.com/romnvll/Tournament/assets/1440006/a876fddb-b88d-4f2c-8791-b89c3885593e)
+
 * Calcul automatique des points en fonction des scores
 * Generation de QR code pour les evenements
 
