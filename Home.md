@@ -11,7 +11,7 @@ le logiciel est capable de :
 <img src="https://github.com/romnvll/Tournament/assets/1440006/418888f2-845b-43d0-91f8-3f0b2befa584" width="600" height="400" />
 
 * Création automatique des rencontres
-* Aide au placement des rencontres avec gestion de multiple terrain
+* Aide au placement des rencontres avec gestion de multiple terrains
 <img src="https://github.com/romnvll/Tournament/assets/1440006/a876fddb-b88d-4f2c-8791-b89c3885593e" width="600" height="400" />
 
 
