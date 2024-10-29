@@ -28,5 +28,6 @@ C'est aussi
 
 * Une vue pour la ou les tables. La table peut connaitre toutes les rencontres d'un terrain
 <img src="https://github.com/romnvll/Tournament/assets/1440006/bc87b254-422a-432f-af17-2933ad6cfccf" width="600" height="400" />
+
 * une gestion des arbitres
 * la gestion des tables ( des personnes peuvent rentrer directement des scores depuis un smartphone )
