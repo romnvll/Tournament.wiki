@@ -2,7 +2,7 @@ Bienvenue sur la page de Tournament.
 Il s'agit d'un logiciel de gestion de tournoi de handball avec la methode du round robbin .
 
 le logiciel est capable de :
-* Gestion de plusieurs tournois
+* Gerer de plusieurs tournois
 <img src="https://github.com/romnvll/Tournament/assets/1440006/3f7db5f3-f31b-4b37-a9d1-9e95c57ad05e" width="600" height="400" />
 
 * Gestion des équipes
@@ -12,7 +12,7 @@ le logiciel est capable de :
 
 * Création automatique des rencontres
 * Aide au placement des rencontres avec gestion de multiple terrains
-<img src="https://github.com/romnvll/Tournament/assets/1440006/a876fddb-b88d-4f2c-8791-b89c3885593e" width="600" height="400" />
+![image](https://github.com/user-attachments/assets/462665ae-f44e-4d6f-8d30-cd62cf44834b)
 
 
 * Calcul automatique des points en fonction des scores
@@ -28,3 +28,5 @@ C'est aussi
 
 * Une vue pour la ou les tables. La table peut connaitre toutes les rencontres d'un terrain
 <img src="https://github.com/romnvll/Tournament/assets/1440006/bc87b254-422a-432f-af17-2933ad6cfccf" width="600" height="400" />
+* une gestion des arbitres
+* la gestion des tables ( des personnes peuvent rentrer directement des scores depuis un smartphone )
