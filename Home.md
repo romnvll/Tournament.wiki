@@ -1,6 +1,6 @@
-# Tournament - Logiciel de gestion de tournoi de handball
+# MatchEvent Pro- Logiciel de gestion de tournoi de handball
 
-Bienvenue sur la page de **Tournament**, un logiciel dédié à l'organisation et à la gestion des tournois de handball, basé sur le format **Round Robin**.
+Bienvenue sur la page de **MatchEvent Pro**, un logiciel dédié à l'organisation et à la gestion des tournois de handball, basé sur le format **Round Robin**.
 
 ## Fonctionnalités principales
 
